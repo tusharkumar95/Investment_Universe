@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02T08:06:18.815470+00:00",
+  "generated_at_utc": "2026-12-03T12:43:57.114365+00:00",
   "config_version": 4,
   "markets": {
     "Canada": {
-      "discovered": 4545,
-      "eligible": 577,
+      "discovered": 4603,
+      "eligible": 581,
       "selected": 100,
       "minimum": 50,
       "target": 100,
@@ -12,7 +12,7 @@
     },
     "India": {
       "discovered": 8669,
-      "eligible": 4300,
+      "eligible": 4291,
       "selected": 100,
       "minimum": 50,
       "target": 100,
