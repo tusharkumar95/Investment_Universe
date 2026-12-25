@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-24T17:22:25.893181+00:00",
+  "generated_at_utc": "2026-12-25T17:17:11.582921+00:00",
   "config_version": 4,
   "markets": {
     "Canada": {
-      "discovered": 4696,
-      "eligible": 574,
-      "selected": 100,
+      "discovered": 4572,
+      "eligible": 582,
+      "selected": 99,
       "minimum": 50,
       "target": 100,
-      "selection_status": "TARGET"
+      "selection_status": "FRESH_PARTIAL"
     },
     "India": {
-      "discovered": 8648,
-      "eligible": 4225,
+      "discovered": 8651,
+      "eligible": 4245,
       "selected": 100,
       "minimum": 50,
       "target": 100,
